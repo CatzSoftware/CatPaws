@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CatPaws 陪你打字的桌面貓 · CatzSoftware</title>
+<meta name="description" content="CatPaws：一隻坐在桌面上的貓。你按哪個鍵，牠就按自己鍵盤上的同一顆。">
+<meta name="theme-color" content="#f3eeff">
+<link rel="icon" href="./icon.png" type="image/png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="CatPaws 首頁"><img src="./icon.png" alt="" width="36" height="36">CatPaws</a>
+    <nav aria-label="頁首連結">
+      <a href="./privacy/">隱私權政策</a>
+      <a href="#support">支援</a>
+      <span class="lang" role="group" aria-label="語言">
+        <button type="button" lang="zh-Hant" data-lang="zh-Hant" aria-pressed="true">繁中</button>
+        <button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>你打字，牠也打字</h1>
+        <p>一隻坐在桌面上的貓，面前有一把小鍵盤。你在任何程式裡按哪個鍵，牠就伸手去按牠鍵盤上的同一顆。</p>
+        <div class="stores">
+          <a class="btn" role="link" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.8-4.2M14 5.2c.7-.8 1.2-2 1-3.2-1 .1-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4"/></svg>
+            <span>Mac App Store<small>即將推出</small></span>
+          </a>
+          <a class="btn" role="link" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7L3 18.5zM11 12.5h10V21l-10-1.4z"/></svg>
+            <span>Microsoft Store<small>即將推出</small></span>
+          </a>
+        </div>
+      </div>
+      <div class="try" id="try">
+        <img src="./cat-typing.png" alt="灰色虎斑貓在小鍵盤上打字" width="840" height="750">
+        <canvas width="672" height="600" role="img" aria-label="跟著你打字的貓" hidden></canvas>
+        <div class="controls" hidden>
+          <textarea rows="2" placeholder="在這裡打字" aria-label="試打區" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea>
+          <div class="chips" data-chips="breed" role="group" aria-label="貓種"></div>
+          <div class="chips" data-chips="sound" role="group" aria-label="音效">
+            <span>音效</span>
+            <button type="button" aria-pressed="true">關</button>
+            <button type="button" aria-pressed="false">小</button>
+            <button type="button" aria-pressed="false">中</button>
+            <button type="button" aria-pressed="false">大</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="acts" aria-label="貓會做的事">
+      <article>
+        <img src="./cat-fast.png" alt="炸毛的貓" width="840" height="750" loading="lazy">
+        <h2>越快，越炸毛</h2>
+        <p>打得越快毛炸得越開。複製、貼上、復原這些快捷鍵也各有演出。</p>
+      </article>
+      <article>
+        <img src="./cat-run.png" alt="背著鍵盤奔跑的貓" width="840" height="750" loading="lazy">
+        <h2>你在哪裡打字，牠就跑去哪裡</h2>
+        <p>打開傲嬌性格，滑鼠一靠近牠就跑開；關掉就能抓起來放到別處。</p>
+      </article>
+      <article>
+        <img src="./cat-sleep.png" alt="躺在鍵盤上睡著的貓" width="840" height="750" loading="lazy">
+        <h2>停手，牠就睡著</h2>
+        <p>睡久了整顆頭躺到鍵盤上。再按一個鍵，牠就醒來繼續陪你。</p>
+      </article>
+    </section>
+
+    <section class="coats">
+      <div>
+        <h2>十二種貓，花色自己配</h2>
+        <p>毛色、手腳色、斑紋、耳朵、眼睛都能分開挑，有大小兩種尺寸。</p>
+      </div>
+      <div class="row">
+        <img src="./cat-ragdoll.png" alt="布偶貓" width="840" height="750" loading="lazy">
+        <img src="./cat-blue.png" alt="灰藍色的英國短毛貓" width="840" height="750" loading="lazy">
+        <img src="./cat-calico.png" alt="三花貓" width="840" height="750" loading="lazy">
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <h2>支援</h2>
+      <p data-i18n-html>使用上的問題或建議，請寄到 <a href="mailto:catz.software@gmail.com">catz.software@gmail.com</a>。</p>
+      <dl>
+        <dt>貓不跟著我打字（Mac）</dt>
+        <dd>到「系統設定」的「隱私權與安全性」，在「輸入監控」裡打開 CatPaws，再重新打開程式。</dd>
+        <dt>打密碼時貓不動（Mac）</dt>
+        <dd>這是正常的。在密碼欄打字時，macOS 不會把按鍵交給牠。</dd>
+        <dt>沒有聲音</dt>
+        <dd>音效原本是關的。點貓頭圖示打開設定，在「音效」選小、中或大。</dd>
+      </dl>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 CatzSoftware</span>
+    <span><a href="./licenses.txt">第三方授權</a> <a href="./privacy/">隱私權政策</a></span>
+  </footer>
+</div>
+<script src="./i18n.js"></script>
+<script src="./try.js"></script>
+</body>
+</html>
