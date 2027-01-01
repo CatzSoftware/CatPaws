@@ -42,6 +42,8 @@ p { text-wrap: pretty; }
 .btn svg { width: 26px; height: 26px; flex: none; }
 .btn small { display: block; color: #d3c6ee; font-size: 13px; font-weight: 400; }
 .btn[href]:hover { background: var(--accent); }
+.genuine { margin-top: 24px; padding-left: 16px; border-left: 3px solid var(--paw); }
+.hero .genuine p { margin: 2px 0 0; font-size: 16px; }
 
 .try img, .try canvas { display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto; }
 .try textarea { display: block; width: 100%; margin-top: 12px; padding: 12px 16px; border: 3px solid var(--paw); border-radius: 16px; background: #fff; color: var(--ink); font: inherit; line-height: 1.5; resize: none; scrollbar-color: var(--paw) transparent; }
@@ -70,6 +72,8 @@ p { text-wrap: pretty; }
 
 footer { display: flex; justify-content: space-between; gap: 16px; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; }
 footer a + a { margin-left: 16px; }
+footer small { display: block; font-size: 13px; }
+footer a { white-space: nowrap; }
 
 @media (max-width: 760px) {
   .hero, .acts { grid-template-columns: 1fr; }
@@ -79,4 +83,5 @@ footer a + a { margin-left: 16px; }
   .lang { margin-left: auto; }
   .coats { padding: 24px; }
   .coats .row { gap: 8px; }
+  footer { flex-direction: column; }
 }
